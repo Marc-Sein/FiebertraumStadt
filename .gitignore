@@ -1,0 +1,19 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# Build-Outputs
+build.log
+build-progress.txt
+Screenshot.png
+ScreenshotPlayer.png
+Intersection.png
+
+# OS
+.DS_Store
+Thumbs.db
